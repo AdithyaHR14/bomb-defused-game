@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bomb Defuse Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game">
+        <div class="bomb">
+            <h1>💣 Defuse the Bomb</h1>
+            <div class="timer">00:10</div>
+
+            <!-- Hidden Inputs -->
+            <input type="radio" id="red" name="wire">
+            <input type="radio" id="blue" name="wire">
+            <input type="radio" id="green" name="wire">
+
+            <div class="wires">
+                <label for="red" class="red"></label>
+                <label for="blue" class="blue"></label>
+                <label for="green" class="green"></label>
+            </div>
+
+            <!-- Results -->
+            <div class="result defused">✅ Bomb Defused! You Win!</div>
+            <div class="result boom">💥 BOOM! You Lost!</div>
+        </div>
+    </div>
+
+</body>
+
+</html>
